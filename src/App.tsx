@@ -392,61 +392,133 @@ export default function App() {
 
       {/* 8. Footer */}
       <footer className="w-full bg-[#291b15]">
-        <div className="mx-auto flex max-w-[1440px] flex-col gap-[23px] px-6 py-[37px] md:px-12 lg:px-[104px]">
-          <div className="flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-center">
-            <div className="flex items-center gap-[12px]">
-              <img
-                src="/assets/logo.png"
-                alt="Jam’s Cafe logo"
-                className="size-[40px] rounded-full object-cover"
-              />
-              <div className="flex flex-col gap-[3px]">
-                <span className="font-serif text-[21px] leading-[28.35px] text-[#fffdf9]">
-                  Jam’s Cafe
-                </span>
-                <span className="text-[12px] leading-[16.2px] text-[#ead3b9]">
-                  Maligaya, Philippines
-                </span>
+        <div className="mx-auto flex max-w-[1440px] flex-col gap-[32px] px-6 py-[48px] md:px-12 lg:px-[104px]">
+          <div className="grid grid-cols-1 gap-10 md:grid-cols-12 md:gap-8">
+            {/* Brand */}
+            <div className="flex flex-col gap-[12px] md:col-span-5">
+              <div className="flex items-center gap-[12px]">
+                <img
+                  src="/assets/logo.png"
+                  alt="Jam’s Cafe logo"
+                  className="size-[42px] rounded-full object-cover"
+                />
+                <div className="flex flex-col gap-[2px]">
+                  <span className="font-serif text-[22px] leading-[28.6px] text-[#fffdf9]">
+                    Jam’s Cafe
+                  </span>
+                  <span className="text-[12px] leading-[16.2px] text-[#ead3b9]">
+                    Neighborhood Cafe · Maligaya
+                  </span>
+                </div>
               </div>
+              <p className="max-w-[300px] text-[13px] leading-[20px] text-[#ead3b9]/90">
+                Coffee, milk tea, waffles, and savory bites. Stop by for a quick
+                break or message us to order ahead.
+              </p>
             </div>
 
-            <nav
-              aria-label="Footer navigation"
-              className="flex flex-wrap items-center gap-x-[28px] gap-y-2 text-[12px] font-semibold leading-[16.2px] text-[#fffdf9]"
-            >
-              <a href="#menu" className="transition-colors hover:text-[#f0c8a4]">
-                Menu
-              </a>
-              <a href="#about" className="transition-colors hover:text-[#f0c8a4]">
-                About
-              </a>
-              <a href="#contact" className="transition-colors hover:text-[#f0c8a4]">
-                Contact
-              </a>
-              <a
-                href="https://www.facebook.com/profile.php?id=61563109427159"
-                target="_blank"
-                rel="noreferrer"
-                className="transition-colors hover:text-[#f0c8a4]"
-              >
-                Facebook ↗
-              </a>
-              <a
-                href="https://m.me/61563109427159"
-                target="_blank"
-                rel="noreferrer"
-                className="transition-colors hover:text-[#f0c8a4]"
-              >
-                Messenger ↗
-              </a>
-            </nav>
+            {/* Contact Details */}
+            <div className="flex flex-col gap-[10px] md:col-span-4">
+              <p className="text-[11px] font-semibold leading-[14.85px] tracking-[0.16em] text-[#f0c8a4] uppercase">
+                Contact Details
+              </p>
+              <ul className="flex flex-col gap-[10px] text-[13px] leading-[19px] text-[#ead3b9]">
+                <li className="flex items-center gap-[10px]">
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.8"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    className="size-[15px] shrink-0 text-[#f0c8a4]"
+                  >
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                  <span>Maligaya, Philippines</span>
+                </li>
+                <li>
+                  <a
+                    href="tel:09179697037"
+                    className="inline-flex items-center gap-[10px] text-[#fffdf9] transition-colors hover:text-[#f0c8a4]"
+                  >
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="1.8"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      className="size-[15px] shrink-0 text-[#f0c8a4]"
+                    >
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                    </svg>
+                    <span>0917 969 7037</span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="mailto:jezreelabesamis2@gmail.com"
+                    className="inline-flex items-center gap-[10px] text-[#fffdf9] transition-colors hover:text-[#f0c8a4] break-all"
+                  >
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="1.8"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      className="size-[15px] shrink-0 text-[#f0c8a4]"
+                    >
+                      <rect width="20" height="16" x="2" y="4" rx="2" />
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                    </svg>
+                    <span>jezreelabesamis2@gmail.com</span>
+                  </a>
+                </li>
+                <li className="text-[12px] text-[#ead3b9]/80 pt-1">
+                  Dine-in &amp; Takeout · Message us for today’s availability
+                </li>
+              </ul>
+            </div>
+
+            {/* Quick Links */}
+            <div className="flex flex-col gap-[10px] md:col-span-3 md:items-end">
+              <div className="flex flex-col gap-[10px]">
+                <p className="text-[11px] font-semibold leading-[14.85px] tracking-[0.16em] text-[#f0c8a4] uppercase">
+                  Explore
+                </p>
+                <nav
+                  aria-label="Footer navigation"
+                  className="flex flex-col gap-[8px] text-[13px] font-medium leading-[18px] text-[#fffdf9]"
+                >
+                  <a href="#home" className="transition-colors hover:text-[#f0c8a4]">
+                    Home
+                  </a>
+                  <a href="#menu" className="transition-colors hover:text-[#f0c8a4]">
+                    Full Menu
+                  </a>
+                  <a href="#about" className="transition-colors hover:text-[#f0c8a4]">
+                    About Us
+                  </a>
+                  <a href="#contact" className="transition-colors hover:text-[#f0c8a4]">
+                    Find Us
+                  </a>
+                </nav>
+              </div>
+            </div>
           </div>
 
           <div className="h-px w-full bg-[#655043]" />
 
-          <p className="text-[12px] leading-[16.2px] text-[#ead3b9]">
-            © Jam’s Cafe
-          </p>
+          <div className="flex flex-col items-start justify-between gap-2 text-[12px] leading-[16.2px] text-[#ead3b9] sm:flex-row sm:items-center">
+            <p>© {new Date().getFullYear()} Jam’s Cafe. All rights reserved.</p>
+            <p className="text-[#ead3b9]/80">Maligaya, Philippines</p>
+          </div>
         </div>
       </footer>
     </div>
