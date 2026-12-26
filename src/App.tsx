@@ -362,7 +362,7 @@ export default function App() {
 
                 <div className="flex flex-wrap items-center gap-[8px] pt-1">
                   <a
-                    href="https://www.messenger.com/"
+                    href="https://m.me/61563109427159"
                     target="_blank"
                     rel="noreferrer"
                     className="inline-flex items-center gap-[10px] rounded-[8px] bg-[#fae7cd] px-[16px] py-[13px] text-[13px] font-semibold leading-[17.55px] text-[#332017] transition-colors hover:bg-[#f2d6b1]"
@@ -373,7 +373,7 @@ export default function App() {
                     </span>
                   </a>
                   <a
-                    href="https://www.facebook.com/"
+                    href="https://www.facebook.com/profile.php?id=61563109427159"
                     target="_blank"
                     rel="noreferrer"
                     className="inline-flex items-center gap-[10px] rounded-[8px] border border-[#a8856d] px-[16px] py-[13px] text-[13px] font-semibold leading-[17.55px] text-[#fffdf9] transition-colors hover:bg-white/10"
@@ -424,7 +424,7 @@ export default function App() {
                 Contact
               </a>
               <a
-                href="https://www.facebook.com/"
+                href="https://www.facebook.com/profile.php?id=61563109427159"
                 target="_blank"
                 rel="noreferrer"
                 className="transition-colors hover:text-[#f0c8a4]"
@@ -432,7 +432,7 @@ export default function App() {
                 Facebook ↗
               </a>
               <a
-                href="https://www.messenger.com/"
+                href="https://m.me/61563109427159"
                 target="_blank"
                 rel="noreferrer"
                 className="transition-colors hover:text-[#f0c8a4]"
