@@ -292,9 +292,10 @@ export default function App() {
                 <span className="block">of Maligaya.</span>
               </h2>
               <p className="max-w-[430px] text-[15px] leading-[24px] text-[#655148]">
-                Jam’s Cafe is a small neighborhood coffee and milk tea shop in
-                Maligaya, Philippines. Stop by for an iced coffee on a warm day,
-                share a waffle with a friend, or take your favorite milk tea to go.
+                Jam’s Cafe is a small neighborhood coffee and milk tea shop along
+                Ilang-Ilang St. in Maligaya, Quezon City. Stop by for an iced
+                coffee on a warm day, share a waffle with a friend, or take your
+                favorite milk tea to go.
               </p>
             </div>
           </div>
@@ -354,7 +355,10 @@ export default function App() {
                   FIND US
                 </p>
                 <p className="text-[17px] font-semibold leading-[22.95px] text-[#fffdf9]">
-                  Maligaya, Philippines
+                  Ilang-Ilang St., Maligaya, Quezon City
+                </p>
+                <p className="text-[13px] leading-[17.55px] text-[#f9ead6]">
+                  Open daily · 8:00 AM – 11:00 PM
                 </p>
                 <p className="text-[13px] leading-[17.55px] text-[#f9ead6]">
                   Jam’s Cafe on Facebook
@@ -423,21 +427,28 @@ export default function App() {
                 Contact Details
               </p>
               <ul className="flex flex-col gap-[10px] text-[13px] leading-[19px] text-[#ead3b9]">
-                <li className="flex items-center gap-[10px]">
-                  <svg
-                    aria-hidden="true"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    className="size-[15px] shrink-0 text-[#f0c8a4]"
+                <li>
+                  <a
+                    href="https://www.google.com/maps/search/?api=1&query=Ilang-Ilang+St.+Maligaya+Quezon+City"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-start gap-[10px] text-[#fffdf9] transition-colors hover:text-[#f0c8a4]"
                   >
-                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
-                    <circle cx="12" cy="10" r="3" />
-                  </svg>
-                  <span>Maligaya, Philippines</span>
+                    <svg
+                      aria-hidden="true"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="1.8"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      className="mt-[2px] size-[15px] shrink-0 text-[#f0c8a4]"
+                    >
+                      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                      <circle cx="12" cy="10" r="3" />
+                    </svg>
+                    <span>Ilang-Ilang St., Maligaya, Quezon City</span>
+                  </a>
                 </li>
                 <li>
                   <a
@@ -480,8 +491,24 @@ export default function App() {
                     <span>jezreelabesamis2@gmail.com</span>
                   </a>
                 </li>
+                <li className="flex items-center gap-[10px]">
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="1.8"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    className="size-[15px] shrink-0 text-[#f0c8a4]"
+                  >
+                    <circle cx="12" cy="12" r="10" />
+                    <polyline points="12 6 12 12 16 14" />
+                  </svg>
+                  <span>Open daily · 8:00 AM – 11:00 PM</span>
+                </li>
                 <li className="text-[12px] text-[#ead3b9]/80 pt-1">
-                  Dine-in &amp; Takeout · Message us for today’s availability
+                  Dine-in &amp; Takeout
                 </li>
               </ul>
             </div>
@@ -517,7 +544,9 @@ export default function App() {
 
           <div className="flex flex-col items-start justify-between gap-2 text-[12px] leading-[16.2px] text-[#ead3b9] sm:flex-row sm:items-center">
             <p>© {new Date().getFullYear()} Jam’s Cafe. All rights reserved.</p>
-            <p className="text-[#ead3b9]/80">Maligaya, Philippines</p>
+            <p className="text-[#ead3b9]/80">
+              Ilang-Ilang St., Maligaya, Quezon City
+            </p>
           </div>
         </div>
       </footer>
