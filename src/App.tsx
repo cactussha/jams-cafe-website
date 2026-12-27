@@ -154,7 +154,7 @@ export default function App() {
           <div className="mx-auto flex max-w-[1440px] flex-col gap-[34px] px-6 py-14 md:px-12 lg:px-[104px] lg:py-[78px]">
             <div className="flex flex-col gap-[9px]">
               <p className="text-[11px] font-semibold leading-[14.3px] tracking-[0.18em] text-[#824629] uppercase">
-                01 &nbsp;/&nbsp; HOUSE FAVORITES
+                HOUSE FAVORITES
               </p>
               <h2 className="font-serif font-normal text-[38px] leading-[1.14] md:text-[46px] lg:text-[53px] lg:leading-[60.42px] text-[#302018]">
                 Best Sellers
@@ -199,7 +199,7 @@ export default function App() {
           <div className="mx-auto flex max-w-[1440px] flex-col gap-[34px] px-6 py-14 md:px-12 lg:px-[104px] lg:py-[76px]">
             <div className="flex flex-col gap-[9px]">
               <p className="text-[11px] font-semibold leading-[14.85px] tracking-[0.16em] text-[#824629] uppercase">
-                02 &nbsp;/&nbsp; THE FULL MENU
+                THE FULL MENU
               </p>
               <h2 className="font-serif font-normal text-[38px] leading-[1.12] md:text-[46px] lg:text-[53px] lg:leading-[59.36px] text-[#302018]">
                 Find your usual.
@@ -285,7 +285,7 @@ export default function App() {
 
             <div className="flex flex-col items-start gap-[14px]">
               <p className="text-[11px] font-semibold leading-[14.85px] tracking-[0.16em] text-[#824629] uppercase">
-                03 &nbsp;/&nbsp; ABOUT US
+                ABOUT US
               </p>
               <h2 className="font-serif font-normal text-[40px] leading-[1.13] md:text-[46px] lg:text-[56px] lg:leading-[63.28px] text-[#302018]">
                 <span className="block">Your little corner</span>
@@ -306,7 +306,7 @@ export default function App() {
           <div className="mx-auto flex max-w-[1440px] flex-col gap-[30px] px-6 py-14 md:px-12 lg:px-[104px] lg:py-[74px]">
             <div className="flex flex-col gap-[9px]">
               <p className="text-[11px] font-semibold leading-[14.85px] tracking-[0.16em] text-[#824629] uppercase">
-                04 &nbsp;/&nbsp; THE GALLERY
+                THE GALLERY
               </p>
               <h2 className="font-serif font-normal text-[36px] leading-[1.14] md:text-[44px] lg:text-[51px] lg:leading-[58.14px] text-[#302018]">
                 A few things to look forward to.
@@ -340,7 +340,7 @@ export default function App() {
             <div className="grid grid-cols-1 items-center gap-10 rounded-[16px] bg-[#332017] px-7 py-10 md:grid-cols-2 md:gap-12 md:px-10 md:py-12 lg:gap-[75px] lg:px-[52px] lg:py-[48px]">
               <div className="flex flex-col items-start gap-[10px]">
                 <p className="text-[11px] font-semibold leading-[14.85px] tracking-[0.16em] text-[#f0c8a4] uppercase">
-                  05 &nbsp;/&nbsp; COME SAY HELLO
+                  COME SAY HELLO
                 </p>
                 <h2 className="font-serif font-normal text-[36px] leading-[1.14] md:text-[42px] lg:text-[49px] lg:leading-[55.86px] text-[#fffdf9]">
                   See you in Maligaya.
